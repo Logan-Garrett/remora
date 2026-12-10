@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "overrides": {
     "ip-address": ">=10.1.1",
